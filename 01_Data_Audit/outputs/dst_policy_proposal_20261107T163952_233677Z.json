@@ -1,0 +1,26 @@
+{
+  "version": "DST_POLICY_DRAFT_1.0",
+  "status": "PENDING_REVIEW",
+  "source_timezone": "UNCONFIRMED",
+  "conditional_timezone": "America/New_York",
+  "raw_counts_not_deduplicated": true,
+  "spring_forward": {
+    "date": "2025-03-09",
+    "proposed_rule": "Do not create a zero-demand observation for the nonexistent 02:00 local hour."
+  },
+  "fall_back": {
+    "date": "2025-11-02",
+    "proposed_rule": "Preserve raw ambiguous 01:00 observations. Do not assign invented UTC offsets. Propose masking this hour from primary hourly model fitting and evaluation."
+  },
+  "duration": {
+    "proposed_rule": "Flag nonpositive wall-clock durations. Do not automatically exclude them."
+  },
+  "reconciliation_checks": {
+    "spring_expected_23_hours": true,
+    "fall_expected_25_hours": true,
+    "spring_02_no_observed_hour": true,
+    "fall_01_matches_ambiguous_count": true,
+    "november_wallclock_count_nonnegative": true
+  },
+  "approved": false
+}

@@ -1,0 +1,7 @@
+local_clock_hour,observed_raw_starts,special_case
+2025-03-09 01:00:00,1199.0,ordinary
+2025-03-09 02:00:00,,nonexistent_if_NYC_local
+2025-03-09 03:00:00,837.0,ordinary
+2025-11-02 00:00:00,3869.0,ordinary
+2025-11-02 01:00:00,4124.0,ambiguous_if_NYC_local
+2025-11-02 02:00:00,1048.0,ordinary
