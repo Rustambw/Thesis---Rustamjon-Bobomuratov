@@ -1,0 +1,3 @@
+population,station_hours,mean,std_dev,minimum,p25,median,p75,p90,p95,p99,maximum
+All candidate station-hours,18607767,2.4586963605036543,4.970728613904374,0,0,1,3,7,12,24,216
+Observed positive station-hours,9703015,4.715116796171087,6.0617053201153945,1,1,2,6,11,16,29,216

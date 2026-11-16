@@ -1,0 +1,20 @@
+{
+  "notebook": "03_EDA.ipynb",
+  "phase": "3_of_4",
+  "cell": 4,
+  "stations": 2340,
+  "candidate_hours": 18607767,
+  "total_departures": 45750849,
+  "observed_station_days": 775414,
+  "stations_with_fewer_than_30_observed_days": 29,
+  "stations_with_fewer_than_180_observed_days": 189,
+  "stations_with_at_least_300_observed_days": 2050,
+  "median_station_departures": 8622.5,
+  "median_station_mean_hourly_demand": 1.0253453590592532,
+  "median_observed_station_days": 364.0,
+  "coverage_method": "observed_station_day_proxy",
+  "service_availability_verified": false,
+  "station_activity_comparable_on_equal_exposure": false,
+  "reconciliation_passed": true,
+  "created_at_utc": "2026-11-07T20:16:17.132746+00:00"
+}

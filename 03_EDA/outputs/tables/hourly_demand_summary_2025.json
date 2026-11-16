@@ -1,0 +1,17 @@
+{
+  "notebook": "03_EDA.ipynb",
+  "phase": "1_of_4",
+  "cell": 2,
+  "panel_status": "provisional",
+  "total_station_hours": 18607767,
+  "total_departures": 45750849,
+  "observed_positive_hours": 9703015,
+  "inferred_zero_hours": 8904752,
+  "inferred_zero_share_pct": 47.85502741946414,
+  "hours_with_at_least_10_departures": 1282515,
+  "hours_with_at_least_20_departures": 312349,
+  "hours_with_at_least_50_departures": 13832,
+  "quantile_method": "exact_frequency_nearest_rank",
+  "original_data_modified": false,
+  "created_at_utc": "2026-11-07T20:07:41.419093+00:00"
+}

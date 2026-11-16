@@ -1,0 +1,49 @@
+{
+  "notebook": "03_EDA.ipynb",
+  "status": "COMPLETED_WITH_QUALIFICATIONS",
+  "completed_phases": [
+    "Data Overview",
+    "Temporal Patterns",
+    "Station Heterogeneity & Coverage",
+    "Findings & Handoff"
+  ],
+  "source_panel": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/02_Data_Preprocessing/outputs/final/station_hour_panel_2025_provisional.parquet",
+  "source_processing_manifest": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/02_Data_Preprocessing/outputs/final/processing_manifest_2025.json",
+  "panel_rows": 18607767,
+  "stations": 2340,
+  "total_departures": 45750849,
+  "observed_station_days": 775414,
+  "inferred_zero_rows": 8904752,
+  "inferred_zero_share_pct": 47.855,
+  "dst_ambiguous_departures": 4123,
+  "eda_checks": {
+    "frequency_row_count": true,
+    "frequency_departure_total": true,
+    "frequency_zero_count": true,
+    "monthly_departures": true,
+    "weekday_departures": true,
+    "hourly_dst_handling": true,
+    "station_count": true,
+    "station_departures": true,
+    "coverage_station_days": true,
+    "coverage_zero_count": true,
+    "day_distribution": true,
+    "dst_reconciliation": true
+  },
+  "eda_checks_passed": true,
+  "figure_count": 7,
+  "figures": [
+    "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/03_EDA/outputs/figures/01_hourly_demand_distribution_2025.png",
+    "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/03_EDA/outputs/figures/02_monthly_demand_2025.png",
+    "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/03_EDA/outputs/figures/03_day_of_week_demand_2025.png",
+    "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/03_EDA/outputs/figures/04_weekday_weekend_hourly_profiles_2025.png",
+    "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/03_EDA/outputs/figures/05_top_stations_annual_departures_2025.png",
+    "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/03_EDA/outputs/figures/06_station_coverage_vs_mean_demand_2025.png",
+    "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/03_EDA/outputs/figures/07_inferred_zero_share_by_station_coverage_2025.png"
+  ],
+  "findings_document": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/03_EDA/outputs/final/EDA_FINDINGS_2025.md",
+  "feature_engineering_handoff": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/03_EDA/outputs/final/04_Feature_Engineering_HANDOFF.md",
+  "forecasting_ready_without_qualification": false,
+  "source_data_modified": false,
+  "created_at_utc": "2026-11-07T20:39:00.858925+00:00"
+}
