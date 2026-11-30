@@ -1,0 +1,37 @@
+{
+  "notebook": "04_Feature_Engineering.ipynb",
+  "phase": "2_of_4",
+  "cell": 3,
+  "status": "HISTORICAL_FEATURES_CREATED",
+  "rows": 18607767,
+  "stations": 2340,
+  "departures": 45750849,
+  "historical_feature_columns": [
+    "lag_1",
+    "lag_24",
+    "lag_168",
+    "rolling_mean_3",
+    "rolling_mean_24"
+  ],
+  "availability": {
+    "lag_1_available": 18591441,
+    "lag_24_available": 18313881,
+    "lag_168_available": 17942004,
+    "rolling_3_available": 18558864,
+    "rolling_24_available": 18217662
+  },
+  "timestamp_alignment": "exact_local_clock_offsets",
+  "rolling_windows": "past_only_complete_history",
+  "missing_history_imputed_as_zero": false,
+  "ambiguous_dst_history_allowed": false,
+  "same_hour_target_used_as_predictor": false,
+  "inferred_zero_history_retained": true,
+  "source_timezone_confirmed": false,
+  "full_operational_coverage_verified": false,
+  "unit_test_passed": true,
+  "validation_passed": true,
+  "source_data_modified": false,
+  "output_path": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/04_Feature_Engineering/intermediate/historical_features_2025.parquet",
+  "output_sha256": "a4c0948658d3d1848d432742b85e8ad809f9136f66ca706ada6d5a5425793fcf",
+  "created_at_utc": "2026-11-07T21:12:11.226814+00:00"
+}

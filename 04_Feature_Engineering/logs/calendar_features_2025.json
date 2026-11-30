@@ -1,0 +1,37 @@
+{
+  "notebook": "04_Feature_Engineering.ipynb",
+  "phase": "2_of_4",
+  "cell": 2,
+  "status": "CALENDAR_FEATURES_CREATED",
+  "source_panel": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/02_Data_Preprocessing/outputs/final/station_hour_panel_2025_provisional.parquet",
+  "output_path": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/04_Feature_Engineering/intermediate/calendar_features_2025.parquet",
+  "rows": 18607767,
+  "stations": 2340,
+  "departures": 45750849,
+  "inferred_zero_rows": 8904752,
+  "dst_ambiguous_rows": 2086,
+  "predictor_columns": [
+    "station_id",
+    "hour_of_day",
+    "day_of_week",
+    "month",
+    "is_weekend"
+  ],
+  "target_column": "departures",
+  "quality_only_columns": [
+    "is_inferred_zero",
+    "dst_ambiguous_hour"
+  ],
+  "hour_of_day_range": [
+    0,
+    23
+  ],
+  "day_of_week_convention": "ISO_1_Monday_7_Sunday",
+  "historical_features_created": false,
+  "chronological_split_created": false,
+  "source_timezone_confirmed": false,
+  "source_data_modified": false,
+  "validation_passed": true,
+  "output_sha256": "706e30e7ffe3a199fa5a086b8bbd221258c84fdcb2e0ab446b8ed75f84286c5d",
+  "created_at_utc": "2026-11-07T21:02:38.673376+00:00"
+}

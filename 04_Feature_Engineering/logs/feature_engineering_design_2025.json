@@ -1,0 +1,90 @@
+{
+  "notebook": "04_Feature_Engineering.ipynb",
+  "phase": "1_of_4",
+  "cell": 1,
+  "source_panel": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/02_Data_Preprocessing/outputs/final/station_hour_panel_2025_provisional.parquet",
+  "source_metadata": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/02_Data_Preprocessing/outputs/final/station_metadata_2025_nyc_candidate.parquet",
+  "source_eda_manifest": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/03_EDA/outputs/final/EDA_COMPLETION_MANIFEST_2025.json",
+  "input": {
+    "panel_rows": 18607767,
+    "stations": 2340,
+    "departures": 45750849,
+    "observed_positive_rows": 9703015,
+    "inferred_zero_rows": 8904752
+  },
+  "forecast_design": {
+    "target": "departures",
+    "station_key": "station_id",
+    "time_key": "hour_local",
+    "forecast_horizon_hours": 1,
+    "forecast_origin": "end_of_previous_hour",
+    "target_unit": "departures_per_station_hour",
+    "timestamp_semantics": "naive_local_clock",
+    "source_timezone_confirmed": false,
+    "modeling_scope": "2025_provisional_nyc_candidates"
+  },
+  "split_boundaries": {
+    "train_start": "2025-01-01 00:00:00",
+    "train_end_exclusive": "2025-09-01 00:00:00",
+    "validation_start": "2025-09-01 00:00:00",
+    "validation_end_exclusive": "2025-11-01 00:00:00",
+    "test_start": "2025-11-01 00:00:00",
+    "test_end_exclusive": "2026-01-01 00:00:00"
+  },
+  "feature_policy": {
+    "calendar_features": [
+      "hour_of_day",
+      "day_of_week",
+      "month",
+      "is_weekend"
+    ],
+    "station_features": [
+      "station_id"
+    ],
+    "historical_lag_hours": [
+      1,
+      24,
+      168
+    ],
+    "historical_rolling_window_hours": [
+      3,
+      24
+    ],
+    "lag_alignment": "exact_station_and_clock_timestamp_offset",
+    "missing_history_policy": "NULL_not_artificial_zero",
+    "rolling_policy": "past_only_with_explicit_history_completeness",
+    "inferred_zeros_allowed_as_target": true,
+    "inferred_zero_flag_as_predictor": false,
+    "exclude_ambiguous_dst_hour_from_modeling": true,
+    "missing_station_days_zero_filled": false,
+    "random_train_test_split": false
+  },
+  "leakage_policy": {
+    "forbidden_same_time_predictors": [
+      "departures",
+      "station_day_departures",
+      "station_day_observed_hours",
+      "is_inferred_zero",
+      "dst_ambiguous_hour",
+      "coverage_proxy",
+      "service_availability_verified"
+    ],
+    "lags_must_precede_target": true,
+    "rolling_windows_include_current_target": false,
+    "chronological_split_required": true,
+    "split_learned_transformations_train_only": true,
+    "missing_timestamp_is_not_zero": true,
+    "model_selection_uses_test_set": false
+  },
+  "methodological_limitations": [
+    "Operational station availability is not verified",
+    "Inferred zeros are provisional target observations",
+    "Station-days without departures are missing",
+    "Source timezone is not independently confirmed",
+    "Fall-back local hour is temporally ambiguous",
+    "Evaluation requires coverage sensitivity analysis"
+  ],
+  "source_data_modified": false,
+  "features_constructed": false,
+  "models_trained": false
+}
