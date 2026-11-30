@@ -1,0 +1,79 @@
+{
+  "notebook": "05_Forecasting.ipynb",
+  "phase": "2_of_4",
+  "cell": 2,
+  "status": "BASELINE_VALIDATION_COMPLETED",
+  "forecast_horizon_hours": 1,
+  "train_rows": 12449559,
+  "validation_rows": 3089808,
+  "validation_departures": 10014252,
+  "baseline_models": [
+    "lag_168",
+    "lag_1",
+    "lag_24",
+    "train_fitted_hour_of_week_mean",
+    "zero_forecast"
+  ],
+  "primary_metric": "MAE",
+  "validation_metrics": [
+    {
+      "baseline": "lag_168",
+      "observations": 3089808,
+      "mae": 1.8463596728513119,
+      "rmse": 3.6310704107909486,
+      "mean_poisson_deviance": 9.432712294887967
+    },
+    {
+      "baseline": "lag_1",
+      "observations": 3089808,
+      "mae": 1.9129517942602312,
+      "rmse": 3.8240194845214828,
+      "mean_poisson_deviance": 9.795506580029622
+    },
+    {
+      "baseline": "lag_24",
+      "observations": 3089808,
+      "mae": 1.9621773475041946,
+      "rmse": 3.901056503717297,
+      "mean_poisson_deviance": 10.507737051901248
+    },
+    {
+      "baseline": "train_fitted_hour_of_week_mean",
+      "observations": 3089808,
+      "mae": 3.0801355045773424,
+      "rmse": 5.837199102111579,
+      "mean_poisson_deviance": 5.653365045163928
+    },
+    {
+      "baseline": "zero_forecast",
+      "observations": 3089808,
+      "mae": 3.241059638657159,
+      "rmse": 6.964980551207594,
+      "mean_poisson_deviance": 127.68384219157525
+    }
+  ],
+  "fallback_counts": {
+    "lag_1": 700,
+    "lag_24": 16800,
+    "lag_168": 31320
+  },
+  "fallback_method": "train_fitted_hour_of_week_mean",
+  "training_global_mean": 2.42830408691585,
+  "poisson_deviance_floor": 1e-08,
+  "zero_baseline_deviance_is_floored": true,
+  "test_dataset_accessed": false,
+  "lightgbm_trained": false,
+  "source_data_modified": false,
+  "output_files": {
+    "means": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/05_Forecasting/outputs/baselines/hour_of_week_train_means_2025.csv",
+    "metrics": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/05_Forecasting/outputs/baselines/baseline_validation_metrics_2025.csv",
+    "validation_predictions": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/05_Forecasting/outputs/predictions/baseline_validation_predictions_2025.parquet"
+  },
+  "output_sha256": {
+    "hour_of_week_train_means_2025.csv": "cc7022d1b2bd5ccc7db8dba6214883fccd2bab2d46a854241efaffa18674299e",
+    "baseline_validation_metrics_2025.csv": "b4d67595c3cbe8354300c1ac155858612a63e9dcb5f3852cd58f391a01453b46",
+    "baseline_validation_predictions_2025.parquet": "efe84ad9264746702b68c2219502445a4ea7445967c7b2c500ff2bbb472f4bed"
+  },
+  "validation_passed": true,
+  "created_at_utc": "2026-11-08T11:04:15.857739+00:00"
+}
