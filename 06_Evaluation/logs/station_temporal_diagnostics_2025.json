@@ -1,0 +1,32 @@
+{
+  "notebook": "06_Evaluation.ipynb",
+  "phase": "3_of_4",
+  "cell": 4,
+  "status": "STATION_TEMPORAL_DIAGNOSTICS_COMPLETED",
+  "test_rows": 3066314,
+  "test_departures": 5501159,
+  "test_stations": 2201,
+  "stations_with_lower_lightgbm_mae": 2015,
+  "station_improvement_share_pct": 91.54929577464789,
+  "minimum_exposure_diagnostic_hours": 168,
+  "substantial_coverage_stations": 2196,
+  "substantial_coverage_improvement_share_pct": 91.53005464480874,
+  "monthly_groups": 2,
+  "weekday_groups": 7,
+  "hourly_groups": 24,
+  "weighted_metrics_reconciled": true,
+  "station_table": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/06_Evaluation/outputs/tables/station_level_test_metrics_2025.csv",
+  "temporal_table": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/06_Evaluation/outputs/tables/temporal_test_metrics_2025.csv",
+  "figures": [
+    "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/06_Evaluation/outputs/figures/01_monthly_test_mae_2025.png",
+    "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/06_Evaluation/outputs/figures/02_hourly_test_mae_2025.png",
+    "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/06_Evaluation/outputs/figures/03_station_level_model_comparison_2025.png"
+  ],
+  "source_predictions_sha256": "eef5e3d41af21dfc2a2dba1dff6230b07d9cc4da187faad4b98bd01d00707179",
+  "operational_availability_verified": false,
+  "source_timezone_confirmed": false,
+  "model_retrained": false,
+  "test_driven_tuning": false,
+  "original_data_modified": false,
+  "created_at_utc": "2026-11-08T12:14:25.163887+00:00"
+}

@@ -1,0 +1,51 @@
+{
+  "notebook": "06_Evaluation.ipynb",
+  "status": "SETUP_VERIFIED",
+  "target": "departures",
+  "forecast_horizon_hours": 1,
+  "evaluation_protocol": "rolling_origin_one_hour_ahead_with_observed_prior_counts",
+  "test_period": "2025-11_to_2025-12",
+  "test_rows_expected": 3066314,
+  "selected_model": "poisson_standard",
+  "selected_model_path": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/05_Forecasting/outputs/models/poisson_standard_2025.txt",
+  "selected_model_sha256": "e094a29cd2f79e37376331be0e97ab155d8ebeb2f1f60c1983805f753e037d61",
+  "selected_iteration": 180,
+  "model_feature_order": [
+    "station_code",
+    "hour_of_day",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "lag_1",
+    "lag_24",
+    "lag_168",
+    "rolling_mean_3",
+    "rolling_mean_24"
+  ],
+  "station_encoding_path": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/05_Forecasting/logs/station_encoding_2025.json",
+  "unknown_station_code": -1,
+  "best_baseline": "lag_168",
+  "baseline_train_means_path": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/05_Forecasting/outputs/baselines/hour_of_week_train_means_2025.csv",
+  "baseline_global_mean": 2.42830408691585,
+  "baseline_missing_history_fallback": "train_only_hour_of_week_mean",
+  "primary_metric": "MAE",
+  "secondary_metrics": [
+    "RMSE",
+    "mean_poisson_deviance"
+  ],
+  "poisson_prediction_floor": 1e-08,
+  "subgroup_dimensions": [
+    "seen_vs_unseen_stations",
+    "inferred_zero_vs_observed_positive",
+    "station_identity",
+    "calendar_period"
+  ],
+  "test_data_used_for_tuning": false,
+  "additional_training_allowed": false,
+  "historical_nan_imputation": false,
+  "inferred_zero_flag_as_predictor": false,
+  "source_timezone_confirmed": false,
+  "operational_availability_verified": false,
+  "test_predictions_generated": false,
+  "source_data_modified": false
+}

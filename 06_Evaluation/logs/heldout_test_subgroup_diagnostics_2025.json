@@ -1,0 +1,25 @@
+{
+  "notebook": "06_Evaluation.ipynb",
+  "phase": "3_of_4",
+  "cell": 3,
+  "status": "TEST_SUBGROUP_DIAGNOSTICS_COMPLETED",
+  "test_rows": 3066314,
+  "test_departures": 5501159,
+  "unseen_station_rows": 70455,
+  "lag_168_fallback_rows": 68082,
+  "inferred_zero_rows": 1649410,
+  "analyses": [
+    "station_x_target",
+    "station_status",
+    "lag_history"
+  ],
+  "global_metrics_reconciled": true,
+  "all_subgroup_counts_reconciled": true,
+  "source_prediction_sha256": "eef5e3d41af21dfc2a2dba1dff6230b07d9cc4da187faad4b98bd01d00707179",
+  "output_csv": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/06_Evaluation/outputs/tables/heldout_test_subgroup_metrics_2025.csv",
+  "output_sha256": "a39867a0ede4bb324d580e7790df8a6ca4f7f0a2bf00eb7a9e509fa96f380e60",
+  "model_retrained": false,
+  "test_driven_tuning": false,
+  "source_data_modified": false,
+  "created_at_utc": "2026-11-08T12:09:29.756721+00:00"
+}

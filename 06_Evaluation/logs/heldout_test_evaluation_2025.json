@@ -1,0 +1,41 @@
+{
+  "notebook": "06_Evaluation.ipynb",
+  "phase": "2_of_4",
+  "cell": 2,
+  "status": "HELDOUT_TEST_EVALUATION_COMPLETED",
+  "selected_model": "poisson_standard",
+  "selected_iterations": 180,
+  "best_baseline": "lag_168",
+  "test_rows": 3066314,
+  "test_departures": 5501159,
+  "train_unseen_station_count": 64,
+  "train_unseen_station_rows": 70455,
+  "lag_168_fallback_rows": 68082,
+  "test_model_metrics": {
+    "mae": 1.0059430262421027,
+    "rmse": 1.844877168323102,
+    "mean_poisson_deviance": 1.1536111110281135
+  },
+  "test_baseline_metrics": {
+    "mae": 1.3954492054167411,
+    "rmse": 2.852716839447687,
+    "mean_poisson_deviance": 8.42829532266238
+  },
+  "test_mae_reduction_pct": 27.912601738758028,
+  "poisson_deviance_floor": 1e-08,
+  "test_data_used_for_tuning": false,
+  "model_retrained": false,
+  "baseline_refitted": false,
+  "source_timezone_confirmed": false,
+  "operational_availability_verified": false,
+  "inferred_zero_targets_provisional": true,
+  "source_data_modified": false,
+  "prediction_path": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/06_Evaluation/outputs/predictions/heldout_test_predictions_2025.parquet",
+  "metrics_path": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/06_Evaluation/outputs/tables/heldout_test_metrics_2025.csv",
+  "artifact_sha256": {
+    "heldout_test_predictions_2025.parquet": "eef5e3d41af21dfc2a2dba1dff6230b07d9cc4da187faad4b98bd01d00707179",
+    "heldout_test_metrics_2025.csv": "2bca35fe212a55c2b963899db020e33593f02fe208c9394d7f79c5bb15da67f0"
+  },
+  "validation_passed": true,
+  "created_at_utc": "2026-11-08T11:58:21.061491+00:00"
+}

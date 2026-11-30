@@ -1,0 +1,67 @@
+{
+  "notebook": "06_Evaluation.ipynb",
+  "status": "COMPLETED_WITH_QUALIFICATIONS",
+  "completed_phases": [
+    "Evaluation Setup",
+    "Held-Out Test Evaluation",
+    "Robustness & Diagnostics",
+    "Research Findings & Handoff"
+  ],
+  "selected_model": "poisson_standard",
+  "selected_iterations": 180,
+  "baseline": "lag_168",
+  "test_rows": 3066314,
+  "test_departures": 5501159,
+  "test_metrics": {
+    "poisson_lightgbm": {
+      "mae": 1.0059430262421027,
+      "rmse": 1.844877168323102,
+      "mean_poisson_deviance": 1.1536111110281135
+    },
+    "weekly_baseline": {
+      "mae": 1.3954492054167411,
+      "rmse": 2.852716839447687,
+      "mean_poisson_deviance": 8.42829532266238
+    }
+  },
+  "test_mae_reduction_pct": 27.912601738758028,
+  "observed_positive_mae_reduction_pct": 31.493305895591252,
+  "inferred_zero_mae_reduction_pct": 14.872027439468,
+  "stations_evaluated": 2201,
+  "stations_with_lower_lightgbm_mae": 2015,
+  "model_sha256": "e094a29cd2f79e37376331be0e97ab155d8ebeb2f1f60c1983805f753e037d61",
+  "prediction_sha256": "eef5e3d41af21dfc2a2dba1dff6230b07d9cc4da187faad4b98bd01d00707179",
+  "model_convergence_established": false,
+  "operational_availability_verified": false,
+  "source_timezone_confirmed": false,
+  "new_model_training": false,
+  "test_driven_tuning": false,
+  "original_data_modified": false,
+  "verification": {
+    "frozen_model_integrity": true,
+    "prediction_integrity": true,
+    "main_metrics": true,
+    "subgroup_reconciliation": true,
+    "station_reconciliation": true,
+    "temporal_reconciliation": true,
+    "research_findings": true,
+    "figure_integrity": true
+  },
+  "methodological_limitations": [
+    "The station-hour panel is provisional.",
+    "Station service availability was not independently verified.",
+    "Inferred zeros are not verified operational zero-demand hours.",
+    "Station-days without observed departures are omitted.",
+    "Source timezone was not independently confirmed.",
+    "DST-ambiguous target hours were excluded.",
+    "Historical lags use local-clock timestamp offsets.",
+    "The model reached the 180-iteration training limit.",
+    "Convergence was not established.",
+    "Forecasting assumes observed prior-hour demand is available.",
+    "The held-out test covers November–December 2025 only.",
+    "No formal uncertainty intervals or significance tests were run."
+  ],
+  "research_findings_path": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/06_Evaluation/outputs/final/EVALUATION_RESEARCH_FINDINGS_2025.md",
+  "thesis_handoff_path": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/06_Evaluation/outputs/final/THESIS_IMPLEMENTATION_HANDOFF_2025.md",
+  "created_at_utc": "2026-11-08T12:23:21.817478+00:00"
+}

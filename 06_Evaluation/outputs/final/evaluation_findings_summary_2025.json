@@ -1,0 +1,41 @@
+{
+  "notebook": "06_Evaluation.ipynb",
+  "phase": "4_of_4",
+  "cell": 5,
+  "status": "RESEARCH_FINDINGS_DOCUMENTED",
+  "test_rows": 3066314,
+  "test_departures": 5501159,
+  "selected_model": "poisson_standard",
+  "baseline": "lag_168",
+  "test_mae_lightgbm": 1.0059430262421027,
+  "test_mae_baseline": 1.3954492054167411,
+  "test_mae_reduction_pct": 27.912601738758028,
+  "validation_mae_reduction_pct": 22.66193186964897,
+  "observed_positive": {
+    "observations": 1416904,
+    "departures": 5501159,
+    "lightgbm_mae": 1.6231383364669918,
+    "baseline_mae": 2.369313477589827,
+    "mae_reduction_pct": 31.493305895591252
+  },
+  "inferred_zero": {
+    "observations": 1649410,
+    "departures": 0,
+    "lightgbm_mae": 0.47574950016983925,
+    "baseline_mae": 0.5588638914565336,
+    "mae_reduction_pct": 14.872027439468
+  },
+  "stations_evaluated": 2201,
+  "stations_with_lower_lightgbm_mae": 2015,
+  "station_improvement_share_pct": 91.54929577464789,
+  "november_mae_reduction_pct": 26.12050683721585,
+  "december_mae_reduction_pct": 30.1612601898166,
+  "convergence_established": false,
+  "service_availability_verified": false,
+  "source_timezone_confirmed": false,
+  "additional_training": false,
+  "test_driven_tuning": false,
+  "source_data_modified": false,
+  "findings_path": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/06_Evaluation/outputs/final/EVALUATION_RESEARCH_FINDINGS_2025.md",
+  "created_at_utc": "2026-11-08T12:19:25.083638+00:00"
+}
