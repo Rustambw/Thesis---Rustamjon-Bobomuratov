@@ -1,0 +1,44 @@
+{
+  "phase": "4_of_4",
+  "cell": 15,
+  "technical_validation_passed": true,
+  "metrics": {
+    "panel_rows": 18607767,
+    "stations": 2340,
+    "total_departures": 45750849,
+    "observed_rows": 9703015,
+    "inferred_zero_rows": 8904752,
+    "null_or_invalid_keys": 0,
+    "invalid_demand_or_zero_flags": 0,
+    "outside_2025": 0,
+    "nonexistent_spring_hours": 0,
+    "incorrect_dst_flags": 0,
+    "incorrect_coverage_flags": 0
+  },
+  "duplicate_station_hour_keys": 0,
+  "retained_stations": 2340,
+  "unmapped_stations": 0,
+  "checks": {
+    "panel_row_count": true,
+    "departure_reconciliation": true,
+    "observed_row_reconciliation": true,
+    "inferred_zero_reconciliation": true,
+    "station_hour_unique": true,
+    "valid_keys_and_values": true,
+    "reporting_window_valid": true,
+    "spring_dst_valid": true,
+    "dst_flags_valid": true,
+    "coverage_flags_valid": true,
+    "station_metadata_consistent": true
+  },
+  "methodological_limitations": [
+    "Source timezone not independently confirmed",
+    "Fall-back local 01:00 remains ambiguous",
+    "Inferred zeros are not verified operational zeros",
+    "Observed station-day coverage may introduce selection bias",
+    "Nonstandard station IDs require careful interpretation"
+  ],
+  "full_operational_coverage_verified": false,
+  "forecasting_ready_without_qualification": false,
+  "created_at_utc": "2026-11-07T19:39:45.484507+00:00"
+}

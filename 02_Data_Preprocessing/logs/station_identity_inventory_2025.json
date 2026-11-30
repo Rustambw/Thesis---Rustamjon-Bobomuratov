@@ -1,0 +1,17 @@
+{
+  "phase": "3_of_4",
+  "cell": 11,
+  "status": "INVENTORY_CREATED",
+  "eligible_departures": 45750890,
+  "unique_station_ids": 2343,
+  "stations_with_multiple_names": 6,
+  "stations_with_large_coordinate_spans": 1,
+  "missing_station_name_rows": 0,
+  "invalid_coordinate_rows": 0,
+  "whitespace_station_id_rows": 1167,
+  "row_count_reconciled": true,
+  "station_merging_applied": false,
+  "zero_filling_applied": false,
+  "coverage_policy_finalized": false,
+  "created_at_utc": "2026-11-07T19:11:31.155762+00:00"
+}

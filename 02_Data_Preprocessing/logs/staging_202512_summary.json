@@ -1,0 +1,14 @@
+{
+  "month": "202512",
+  "raw_rows": 2091620,
+  "csv_members": 3,
+  "invalid_start_timestamp": 0,
+  "invalid_end_timestamp": 0,
+  "missing_ride_id": 0,
+  "missing_start_station_id": 1190,
+  "starts_outside_archive_month": 137,
+  "staged_rows": 2091620,
+  "row_count_reconciled": true,
+  "staging_path": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/02_Data_Preprocessing/intermediate/trip_staging/202512.parquet",
+  "created_at_utc": "2026-11-07T18:45:23.747652+00:00"
+}

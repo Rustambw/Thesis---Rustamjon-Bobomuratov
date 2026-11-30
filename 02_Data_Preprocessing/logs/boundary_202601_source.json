@@ -1,0 +1,17 @@
+{
+  "source_month": "202601",
+  "source_url": "https://s3.amazonaws.com/tripdata/202601-citibike-tripdata.zip",
+  "local_path": "/content/drive/MyDrive/Master Thesis - Rustamjon Bobomuratov/Datasets (2025 full year)/boundary_checks/202601-citibike-tripdata.zip",
+  "status": "DOWNLOADED_VERIFIED",
+  "size_bytes": 353829139,
+  "sha256": "8d579be9515f797739f0ff907576da44f25413bc677e1286a876696a71ae9755",
+  "csv_member_count": 2,
+  "csv_members": [
+    "202601-citibike-tripdata_2.csv",
+    "202601-citibike-tripdata_1.csv"
+  ],
+  "zip_crc_verified": true,
+  "purpose": "December 2025 departure completeness",
+  "included_in_2025_demand": false,
+  "created_at_utc": "2026-11-07T18:51:06.990162+00:00"
+}
